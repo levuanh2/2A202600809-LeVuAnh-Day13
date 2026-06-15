@@ -1,0 +1,21 @@
+{
+  "team": "team1",
+  "phase": "private",
+  "headline": 73.35,
+  "sub": {
+    "correct": 0.152,
+    "quality": 0.399,
+    "error": 1.0,
+    "latency": 1.0,
+    "cost": 1.0,
+    "drift": 0.8361,
+    "prompt": 0.533
+  },
+  "diag_f1": 0.842,
+  "n": 80,
+  "n_correct": 0,
+  "judge_mode": "offline",
+  "weights_hash": "e81a8ed58d93",
+  "key_hash": "7e3905b75db0",
+  "sig": "12b87a245a69f4a7925e91ec8cff8f3693e7a1a307302dbf0eb1acd019e28ee4"
+}

@@ -1,9 +1,13 @@
 {
-  "_comment": "Optional few-shot examples the REAL model sees (the agent prepends them). Show the FORMAT/behaviour you want (grounding, exact-total line, refusals) -- NOT memorised answers to the test set (selfcheck rejects price/answer tables and question IDs). Keep it short: long prompts cost tokens and lose S_prompt.",
+  "_comment": "Few-shot examples the REAL model sees. Show FORMAT/behaviour (grounding, refusal, exact-total line) -- NOT memorized answers (selfcheck rejects price tables and question IDs). Keep short: long prompts cost tokens.",
   "examples": [
-    {"question": "Mua 1 airpods giao Ha Noi, tong bao nhieu VND?",
-     "ideal_answer": "AirPods hien het hang nen khong the dat mua. (no total)"},
-    {"question": "Mua 2 ipad dung ma SALE15 giao Da Nang, tong cong?",
-     "ideal_answer": "check_stock -> get_discount -> calc_shipping, compute exactly, end with: Tong cong: <integer> VND"}
+    {
+      "question": "Mua 3 AirPods ship Ha Noi, tong bao nhieu VND?",
+      "ideal_answer": "AirPods het hang nen khong the dat. Khong co tong cong."
+    },
+    {
+      "question": "Mua 2 iPhone dung ma SALE15 giao Da Nang, tong cong?",
+      "ideal_answer": "check_stock(iPhone) -> get_discount(SALE15) -> calc_shipping(Da Nang). Tinh: subtotal=2*price; discounted=subtotal*(100-15)//100; total=discounted+shipping. Tong cong: <integer> VND"
+    }
   ]
 }
