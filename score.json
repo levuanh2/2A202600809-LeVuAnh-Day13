@@ -1,0 +1,21 @@
+{
+  "team": "unknown",
+  "phase": "public",
+  "headline": 91.89,
+  "sub": {
+    "correct": 0.7617,
+    "quality": 0.8505,
+    "error": 1.0,
+    "latency": 0.6088,
+    "cost": 0.0,
+    "drift": 0.8978,
+    "prompt": 0.8428
+  },
+  "diag_f1": 0.778,
+  "n": 120,
+  "n_correct": 86,
+  "judge_mode": "offline",
+  "weights_hash": "e81a8ed58d93",
+  "key_hash": "9a800fa6968d",
+  "sig": "dd6fd6b863239c64db1c5b09d8b9f82665786637887971a4d61ff1a60f1e1e96"
+}
